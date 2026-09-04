@@ -1,0 +1,37 @@
+proxy_names,official_unit,relation_status,official_unit_type,official_area_km2,proxy_area_km2,intersection_km2,official_covered_pct,proxy_inside_official_pct,intersection_over_union_pct,comparison_note
+10th of ramadan,10th of Ramadan,normalized_name_low_overlap,new_city,377.446,71.9,71.9,19,100,19,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+al shorouk,El Shorouk,normalized_name_low_overlap,new_city,217.495,47.217,46.807,21.5,99.1,21.5,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+al-salheya al-gedida,New Salhia,normalized_match_but_disjoint,new_city,55.871,72.504,0,0,0,0,"The normalized pairing is plausible by label, but the two geometries do not overlap."
+badr,Badr,normalized_name_low_overlap,new_city,79.47,3.874,3.874,4.9,100,4.9,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+capital gardens,Capital Gardens,normalized_name_low_overlap,new_city,123.717,5.311,5.311,4.3,100,4.3,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+east port said,New Port Said (Salam),normalized_match_but_disjoint,new_city,93.076,1.195,0,0,0,0,"The normalized pairing is plausible by label, but the two geometries do not overlap."
+ID_batch_unmapped,,source_artifact,,,,,,,,Empty GeometryCollection with no usable boundary.
+makadi bay,,tourism_resort_not_in_portal_layer,,,,,,,,Makadi Bay is not one of the NUCA portal's 61 boundary units.
+marakia,"North Coast Lands, Sector 1",tourism_resort_not_equivalent_to_boundary_unit,,,,,,,,Resort polygon lies within the broader North Coast landholding.
+marina el alamein,"New Alamein | North Coast Lands, Sector 1",tourism_resort_not_equivalent_to_boundary_unit,,,,,,,,Resort polygon straddles New Alamein and the North Coast landholding.
+mountainview ras el hekma,New Ras El-Hekma,private_project_not_equivalent_to_city_boundary,,,,,,,,Development polygon is a small subset of the portal city boundary.
+nasser (west assiut),Nasser City (West Assiut),normalized_name_reasonable_overlap,new_city,25.23,21.352,18.03,71.5,84.4,63.1,"Normalized-name polygons overlap substantially, but are not identical."
+New Adminstrative Capita | New Adminstrative Capital 2,New Administrative Capital,normalized_name_low_overlap,new_city,774.205,608.513,370.701,47.9,60.9,36.6,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new akhmim,New Akhmim,normalized_name_low_overlap,new_city,41.735,18.047,17.968,43.1,99.6,43,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new al fayoum city,New Fayoum,normalized_name_low_overlap,new_city,53.976,5.966,5.966,11.1,100,11.1,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new al minya,New Minya,normalized_name_low_overlap,new_city,103.487,10.155,10.155,9.8,100,9.8,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new al nobaria city,New Nubaria,normalized_name_low_overlap,new_city,22.428,24.365,12.118,54,49.7,34.9,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new al-fashn,New Al-Fashn,normalized_name_low_overlap,new_city,75.405,0.853,0.853,1.1,100,1.1,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new alexandria,Carrefour Land,different_portal_label_spatial_subset,landholding,1.752,0.545,0.545,31.1,100.0,31.1,Proxy is fully inside the official portal feature labeled Carrefour Land.
+new asyut,New Assiut,normalized_name_low_overlap,new_city,125.904,11.364,11.364,9,100,9,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new bani suef city,New Beni Suef,normalized_name_low_overlap,new_city,105.172,163.609,86.282,82,52.7,47.3,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new borg el-arab,New Borg El Arab,normalized_name_reasonable_overlap,new_city,198.318,111.323,109.974,55.5,98.8,55.1,"Normalized-name polygons overlap substantially, but are not identical."
+new cairo,New Cairo,normalized_name_reasonable_overlap,new_city,420.536,380.986,374.482,89,98.3,87.7,"Normalized-name polygons overlap substantially, but are not identical."
+new damietta,New Damietta,normalized_name_reasonable_overlap,new_city,53.787,29.125,27.954,52,96,50.9,"Normalized-name polygons overlap substantially, but are not identical."
+new ismailia,New Ismailia,normalized_name_low_overlap,new_city,30.014,3.284,3.284,10.9,100,10.9,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new luxor,New Luxor,normalized_match_but_disjoint,new_city,40.73,0.895,0,0,0,0,"The normalized pairing is plausible by label, but the two geometries do not overlap."
+new obour,New Obour,normalized_name_low_overlap,new_city,247.475,2.43,2.43,1,100,1,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new qena,New Qena,normalized_name_low_overlap,new_city,101.921,16.055,15.877,15.6,98.9,15.6,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new sohag,New Sohag,normalized_name_low_overlap,new_city,123.839,12.298,12.102,9.8,98.4,9.8,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new sphinx,New Sphinx,normalized_name_low_overlap,new_city,323.073,569.511,248.997,77.1,43.7,38.7,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+new tiba,New Tiba,normalized_name_low_overlap,new_city,40.243,2.443,2.443,6.1,100,6.1,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+obour,Obour,normalized_name_reasonable_overlap,new_city,56.466,54.165,52.832,93.6,97.5,91.4,"Normalized-name polygons overlap substantially, but are not identical."
+october gardens,October Gardens,normalized_name_low_overlap,new_city,173.5,551.875,151.218,87.2,27.4,26.3,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
+sadat,Sadat City,normalized_name_reasonable_overlap,new_city,495.274,509.245,491.293,99.2,96.5,95.7,"Normalized-name polygons overlap substantially, but are not identical."
+sheikh zayed,Sheikh Zayed,normalized_name_reasonable_overlap,new_city,72.933,53.439,53.317,73.1,99.8,73,"Normalized-name polygons overlap substantially, but are not identical."
+west qena,New West Qena,normalized_name_low_overlap,new_city,37.717,6.836,6.835,18.1,100,18.1,"Administrative proxy captures only part of, or extends beyond, the portal boundary."
